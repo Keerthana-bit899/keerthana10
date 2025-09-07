@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Keerthana | Digital Marketing Portfolio</title>
+  <style>
+    /* Base Styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffffff, #f8f9fa);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #1e88e5;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      animation: slideDown 1s ease-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h2 {
+      font-size: 2rem;
+      color: #1e88e5;
+      text-align: center;
+      margin-bottom: 20px;
+      animation: fadeInLeft 1s ease-in-out;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    p {
+      text-align: center;
+      font-size: 1rem;
+      color: #555;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 260px;
+      transition: transform 0.3s ease;
+      animation: fadeInUp 1.2s ease forwards;
+      opacity: 0;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      color: #1e88e5;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    footer {
+      background-color: #1565c0;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border: none;
+      background-color: #1e88e5;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #0d47a1;
+    }
+
+    /* Animations */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-60px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        transform: translateX(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Keerthana's Digital Portfolio</h1>
+    <p>Digital Marketer | SEO Specialist | Content Strategist</p>
+  </header>
+
+  <div class="container">
+
+    <!-- About Section -->
+    <section>
+      <h2>About Me</h2>
+      <p>I’m <strong>Keerthana</strong>, a passionate digital marketing professional with expertise in SEO, content creation, social media strategy, and paid advertising. I love helping brands grow online through creativity and data-driven strategies.</p>
+      <div style="text-align: center;">
+        <button onclick="inspire()">Motivate Me!</button>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+      <h2>What I Offer</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>SEO Optimization</h3>
+          <p>On-page and off-page SEO strategies to boost search engine rankings and drive traffic.</p>
+        </div>
+        <div class="card">
+          <h3>Social Media Marketing</h3>
+          <p>Content planning, analytics, and advertising for platforms like Instagram and LinkedIn.</p>
+        </div>
+        <div class="card">
+          <h3>Email Campaigns</h3>
+          <p>Designing and managing newsletters that engage and convert leads into loyal customers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+      <h2>Skills</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Google Analytics</h3>
+          <p>Tracking and analyzing user behavior to optimize performance and conversions.</p>
+        </div>
+        <div class="card">
+          <h3>Content Strategy</h3>
+          <p>Planning engaging and SEO-friendly content for blogs, websites, and campaigns.</p>
+        </div>
+        <div class="card">
+          <h3>Paid Ads (SEM)</h3>
+          <p>Creating and optimizing PPC ads using Google Ads and Meta Business Suite.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+      <h2>Highlighted Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Brand Launch Campaign</h3>
+          <p>Managed a successful 3-month campaign that increased new brand followers by 300%.</p>
+        </div>
+        <div class="card">
+          <h3>Blog SEO Revamp</h3>
+          <p>Optimized existing blog content for SEO, leading to a 2x increase in organic traffic.</p>
+        </div>
+        <div class="card">
+          <h3>E-Commerce Ads</h3>
+          <p>Designed Facebook + Google ad strategy for an online store, boosting sales by 45%.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Keerthana | Digital Marketing Portfolio</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function inspire() {
+      alert("You’re doing great, Keerthana! Keep building brands and making digital waves 🚀📱💻");
+    }
+
+    window.addEventListener('load', () => {
+      const cards = document.querySelectorAll('.card');
+      cards.forEach((card, index) => {
+        card.style.animationDelay = `${index * 0.3}s`;
+        card.style.opacity = '1';
+      });
+    });
+  </script>
+</body>
+</html>
